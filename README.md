@@ -12,10 +12,10 @@ My open-source projects started with tasks I wanted to make easier, from recordi
 Give it a URL and a short brief. It records a real browser session and renders a narrated walkthrough and a launch film on your machine. [Watch the App2Reel sample films →](https://github.com/jntv/app2reel#watch-the-sample-films)
 
 **[Vaani](https://github.com/jntv/vaani)**  ·  Python  
-Hold a key, speak, and release to type at your cursor. Whisper runs locally, so your audio stays on your computer.
+On Windows, hold a key, speak, and release to type at your cursor. After the first model download, Vaani can transcribe offline. [Configure the hotkey and language →](https://github.com/jntv/vaani#configuration)
 
 **[Atlas AI](https://github.com/jntv/atlas-ai)**  ·  JavaScript  
-A set of workflows for Claude Code and Codex. Agents map a codebase, plan changes, and run tests and browser checks before marking a task complete.
+Claude Code and Codex can map a codebase, plan changes, and run tests and browser checks. [Explore the Atlas AI workflows →](https://github.com/jntv/atlas-ai#workflows)
 
 ### Tools I use
 
