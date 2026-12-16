@@ -1,8 +1,8 @@
-[![Jayant Kumar Vijay · AI & Data Engineer · Jaipur, India](./assets/jaipur.png)](https://www.jayantkumarvijay.com/)
+[![Jayant Kumar Vijay · AI Engineer · Jaipur, India](./assets/jaipur-night.png)](https://www.jayantkumarvijay.com/)
 
-[Portfolio](https://www.jayantkumarvijay.com/) · [LinkedIn](https://www.linkedin.com/in/jayant-kumar-vijay) · [Résumé (PDF)](https://www.jayantkumarvijay.com/Jayant-Kumar-Vijay-CV.pdf)
+[Portfolio](https://www.jayantkumarvijay.com/) · [LinkedIn](https://www.linkedin.com/in/jayant-kumar-vijay) · [Résumé](https://www.jayantkumarvijay.com/resume)
 
-I build AI tools and the data pipelines behind them. At work, I’ve trained a model to categorize financial transactions and built a system that turns photos of physical assets into searchable records.
+I’m an AI engineer with a background in data engineering. At work, I’ve trained a model to categorize financial transactions and built a system that turns photos of physical assets into searchable records.
 
 My open-source projects started with tasks I wanted to make easier, from recording a product demo to dictating a sentence without leaving my editor.
 
